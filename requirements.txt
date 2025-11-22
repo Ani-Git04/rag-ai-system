@@ -1,0 +1,31 @@
+# Core dependencies
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+python-dotenv==1.0.0
+
+# Hugging Face and LLM
+transformers==4.35.0
+torch==2.1.0
+sentence-transformers==2.2.2
+accelerate==0.24.1
+
+# Vector database
+chromadb==0.4.15
+faiss-cpu==1.7.4
+
+# Document processing
+pypdf==3.17.0
+beautifulsoup4==4.12.2
+requests==2.31.0
+youtube-transcript-api==0.6.1
+langchain==0.0.340
+langchain-community==0.0.10
+
+# Text processing
+tiktoken==0.5.1
+
+# Frontend
+jinja2==3.1.2
+aiofiles==23.2.1
+
